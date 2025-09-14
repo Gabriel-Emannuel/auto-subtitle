@@ -1,0 +1,7 @@
+transformers
+torch
+huggingface_hub
+dotenv
+pytube2
+moviepy
+tqdm

@@ -1,0 +1,12 @@
+**/.vscode
+
+dataset/audio/*
+!dataset/audio/.keep
+
+dataset/transcription/*
+
+models/**
+!models/.keep
+
+.env
+*.json
